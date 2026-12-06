@@ -1,106 +1,247 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>PHET_BOY</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PHETBOY — Aboderin Semilore Gold. Cybersecurity undergraduate focused on web security and penetration testing.">
+  <meta name="theme-color" content="#080d1b">
+  <title>PHETBOY | Aboderin Semilore Gold</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("phetboy-theme");
+      if (saved === "light") document.documentElement.classList.add("light-theme");
+    })();
+  </script>
 </head>
-
 <body>
-    <button id="theme-toggle">🌙</button>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">skills</a>
-        <a href="#projects">projects</a>
-        <a href="#contact">contact</a>
-    </nav>
-<section id="home">
-    <h1>Hi, I'm phetboy👋</h1>
-<img src="1000083987.jpg" alt="Photo of Phetboy" class="profile-pic">
-<p>Cybersecurity Student | Tech Enthusiast</p>
+  <div class="site-shell">
+    <header class="header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="logo" href="#home" aria-label="PHETBOY home">PHET<span>BOY</span><i>.</i></a>
 
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#focus">Focus</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certification">Certification</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
 
-<p>Future Penetration Tester| Cybersecurity Learner</p>
-<p>
-    welcome to my personal website 
-    I'm learning Cybersecurity and working towards penetration testing.
-</p> 
-<div class="home-buttons">
-    <a href="#projects" class="btn">view my projects</a>
-    <a href="#contact" class="btn btn-outline">contact me</a>
-</div>
-<div class="social-links">
-    <a href="https://github.com/phetisaboy" target="_blank">GitHub</a>
-</div>
-</section>
-<section id="about">
-    <h2>About Me</h2>
-<p>
-    I'm Aboderin semilore Gold, a Cybersecurity security at the Federal university of Technology. I'm passionate about understanding how systems break so i can learn how to defend them.
-    </p> 
+        <div class="nav-actions">
+          <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+            <svg class="theme-icon" id="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/>
+            </svg>
+          </button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
 
-    <p>
-        Right now I'm building my foundation in web penetration testing - learning how attackers think, and praticting on labs and real-world scnerios as i go.
-    </p>
+    <main>
+      <section class="hero container" id="home">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> CYBERSECURITY UNDERGRADUATE</p>
+          <h1>Building my path in <span class="gradient-text">cybersecurity.</span></h1>
+          <p class="hero-description">
+            I'm Aboderin Semilore Gold, known as PHETBOY. A cybersecurity undergraduate developing practical skills in web security, penetration testing and secure application development.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-secondary" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-socials" aria-label="Social links">
+            <a class="social-icon" href="https://github.com/phetisaboy" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.2 15 3a13 13 0 0 0-7 0C5.5 1.2 4.3 1.5 4.3 1.5a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 8 18.1V22"/></svg>
+            </a>
+            <a class="social-icon" href="https://www.linkedin.com/in/aboderin-semilore-4776463a6/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a class="social-icon" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aboderinsemilore504%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Send email" title="Gmail">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            </a>
+          </div>
+        </div>
 
-     <p> 
-         Outside of security, I also run a content channel,
-         <strong>PHET AI EDITING</strong>, Focused on AI-powered video editing and creative effects.
-    </p>
-</section>
+        <div class="hero-image">
+          <div class="image-frame">
+            <img src="1000083987.jpg" alt="Portrait of Aboderin Semilore Gold">
+            <div class="image-overlay"></div>
+          </div>
+          <div class="image-caption">
+            <span class="caption-line"></span>
+            <div><strong>PHETBOY</strong><small>Learn. Build. Secure.</small></div>
+          </div>
+          <span class="image-decoration decoration-one"></span>
+          <span class="image-decoration decoration-two"></span>
+        </div>
+      </section>
 
-<section id="skills">
-    <h2> Skills</h2>
-    <ul>
-    <li>Linux Basics</li>
-    <li>Google Cybersecurity (Coursera - Learning)</li>
-    <li>Python Basics</li>
-    <li>Cybersecurity Fundamentals</li>
-    <li>HTML</li>
-</ul>
-</section>
+      <section class="section container" id="about">
+        <div class="section-heading">
+          <p class="section-kicker">01 / INTRODUCTION</p>
+          <h2>About <span class="gradient-text">me</span></h2>
+          <p class="section-description">A growing cybersecurity practitioner focused on learning by building and practising.</p>
+        </div>
+        <div class="about-content">
+          <div class="about-main">
+            <h3>Curiosity drives the work.</h3>
+            <p>
+              I'm a B.Sc. Cybersecurity student at the Federal University of Technology, Akure (FUTA). I'm building a strong foundation in cybersecurity through structured learning, hands-on practice and personal projects.
+            </p>
+            <p>
+              My current direction is web security and penetration testing. I'm interested in understanding how web applications work, identifying security weaknesses responsibly and learning how to make systems more secure.
+            </p>
+          </div>
+          <div class="about-details">
+            <div class="detail-card"><span>EDUCATION</span><strong>B.Sc. Cybersecurity</strong><small>FUTA · 200 Level</small></div>
+            <div class="detail-card"><span>CAREER DIRECTION</span><strong>Web Security</strong><small>Penetration Testing</small></div>
+            <div class="detail-card"><span>APPROACH</span><strong>Learn by doing</strong><small>Practice · Build · Improve</small></div>
+          </div>
+        </div>
+      </section>
 
-<section id="projects">
-    <h2>Projects</h2>
+      <section class="section section-muted" id="focus">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">02 / DIRECTION</p>
+            <h2>Areas of <span class="gradient-text">focus</span></h2>
+            <p class="section-description">The areas I'm currently exploring and developing.</p>
+          </div>
+          <div class="focus-grid">
+            <article class="focus-card">
+              <span class="card-number">01</span>
+              <div class="focus-icon">⌘</div>
+              <h3>Web Security</h3>
+              <p>Understanding common web vulnerabilities, security controls and application behaviour.</p>
+              <span class="card-label">PRIMARY FOCUS</span>
+            </article>
+            <article class="focus-card">
+              <span class="card-number">02</span>
+              <div class="focus-icon">⌕</div>
+              <h3>Penetration Testing</h3>
+              <p>Learning structured, authorised testing methods to assess application security.</p>
+              <span class="card-label">DEVELOPING</span>
+            </article>
+            <article class="focus-card">
+              <span class="card-number">03</span>
+              <div class="focus-icon">⌬</div>
+              <h3>AI Security</h3>
+              <p>Exploring security considerations around AI-powered systems and applications.</p>
+              <span class="card-label">EXPLORING</span>
+            </article>
+          </div>
+        </div>
+      </section>
 
-    <div class="project-card">
-        <h3>Cybersecurity Portfolio</h3>
-        <p>
-            My hands-on learning journey in cybersecurity — labs, CTF
-            write-ups, and projects as I work through the Google
-            Cybersecurity Certificate and build toward web penetration
-            testing.
-        </p>
-        <a href="https://github.com/phetisaboy/cybersecurity-portfolio" target="_blank">View on GitHub</a>
-    </div>
+      <section class="section container" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">03 / SELECTED WORK</p>
+          <h2>Projects &amp; <span class="gradient-text">building</span></h2>
+          <p class="section-description">Practical work and concepts I'm developing as I grow my technical skills.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top"><span class="project-tag">PYTHON · SECURITY</span><span class="project-symbol">↗</span></div>
+            <h3>Web Security Scanner</h3>
+            <p>A basic Python-based web inspection tool that checks HTTPS usage, response information, common security headers and page links.</p>
+            <div class="project-stack"><span>Python</span><span>Requests</span><span>BeautifulSoup</span></div>
+            <div class="project-status"><span class="status-dot"></span> Learning project</div>
+          </article>
+          <article class="project-card project-planned">
+            <div class="project-top"><span class="project-tag">RED-TEAM WORKSPACE</span><span class="project-symbol">⌘</span></div>
+            <h3>PROBEFORGE</h3>
+            <p>A planned practical workspace concept focused on supporting structured red-team learning, security exercises and hands-on workflows.</p>
+            <div class="project-stack"><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span></div>
+            <div class="project-status"><span class="status-dot status-planned"></span> In planning</div>
+          </article>
+        </div>
+      </section>
 
-    <div class="project-card">
-        <h3>This Portfolio Website</h3>
-        <p>
-            The site you're on right now — built from scratch with
-            HTML and CSS as I learn web development alongside
-            cybersecurity.
-        </p>
-        <a href="https://github.com/phetisaboy/Phetboy-portfolio" target="_blank">View on GitHub</a>
-    </div>
-</section>
+      <section class="section section-muted" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">04 / TOOLKIT</p>
+            <h2>Technical <span class="gradient-text">skills</span></h2>
+            <p class="section-description">Tools and technologies I've studied or worked with. My skills are continuously developing.</p>
+          </div>
+          <div class="skills-layout">
+            <div class="skill-group">
+              <h3>Programming &amp; Web</h3>
+              <div class="skill-list"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+            </div>
+            <div class="skill-group">
+              <h3>Systems &amp; Security</h3>
+              <div class="skill-list"><span>Kali Linux</span><span>Linux CLI</span><span>Web Security Fundamentals</span></div>
+            </div>
+            <div class="skill-group">
+              <h3>Libraries &amp; Tools</h3>
+              <div class="skill-list"><span>Requests</span><span>BeautifulSoup</span><span>Git</span><span>GitHub</span><span>VS Code</span></div>
+            </div>
+            <div class="skill-group">
+              <h3>Development Technologies</h3>
+              <div class="skill-list"><span>Flask</span><span>Supabase</span></div>
+            </div>
+          </div>
+          <div class="learning-content">
+            <div><p class="section-kicker">CURRENTLY DEVELOPING</p><h3>What's next in my learning path</h3></div>
+            <div class="learning-list">
+              <div class="learning-item"><span class="learning-bullet"></span>Burp Suite</div>
+              <div class="learning-item"><span class="learning-bullet"></span>Networking</div>
+              <div class="learning-item"><span class="learning-bullet"></span>TCPDump</div>
+              <div class="learning-item"><span class="learning-bullet"></span>Web Application Security Testing</div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<section id="contact">
-    <h2>Contact</h2>
+      <section class="section container" id="certification">
+        <div class="section-heading">
+          <p class="section-kicker">05 / LEARNING MILESTONE</p>
+          <h2>Certification</h2>
+          <p class="section-description">A milestone in my cybersecurity learning journey.</p>
+        </div>
+        <article class="certification-card">
+          <div class="cert-icon">G</div>
+          <div class="cert-content">
+            <span class="cert-issuer">GOOGLE · COURSERA</span>
+            <h3>Google Cybersecurity Professional Certificate</h3>
+            <p>Professional certificate covering foundational cybersecurity concepts, tools and practices.</p>
+            <a class="cert-link" href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/D1ORG6Y5HFY4" target="_blank" rel="noopener noreferrer">View certificate <span>↗</span></a>
+          </div>
+          <span class="cert-status"><span class="status-dot"></span> Earned</span>
+        </article>
+      </section>
 
-    <p>Want to connect or follow my progress? Reach out below:</p>
+      <section class="section contact-section" id="contact">
+        <div class="container contact-content">
+          <p class="section-kicker">06 / CONTACT</p>
+          <h2>Let's connect<span class="gradient-text">.</span></h2>
+          <p>Open to connecting with fellow learners, cybersecurity enthusiasts and people building in technology.</p>
+          <a class="btn btn-primary contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aboderinsemilore504%40gmail.com" target="_blank" rel="noopener noreferrer">Send me an email <span>↗</span></a>
+          <div class="contact-links">
+            <a href="https://github.com/phetisaboy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/aboderin-semilore-4776463a6/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
 
-    <div class="contact-links">
-    <a href="mailto:aboderinsemilore504@gmail.com">Email Me</a>
-    <a href="https://github.com/phetisaboy" target="_blank">GitHub</a>
-    <a href="https://wa.me/2349026206242" target="_blank">Whatsapp</a>
-    <a href="https://www.linkedin.com/in/aboderin-semilore-4776463a6" target="_blank">LinkedIn</a>
-    <a href="https://x.com/Phet_Boy01" target="_blank">X</a>
-</div>
-</section>
-<script src="script.js"></script>
+    <footer class="footer container">
+      <a class="logo footer-logo" href="#home">PHET<span>BOY</span><i>.</i></a>
+      <p>© <span id="current-year"></span> PHETBOY · Aboderin Semilore Gold</p>
+      <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
